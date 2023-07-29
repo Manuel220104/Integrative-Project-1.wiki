@@ -1,1 +1,2 @@
-f
+Accentos is a bookstore located at EAFIT University, whose main function is to sell books and other materials.
+In this project we seek to develop a web application that will allow you to register or enter as an anonymous user, to check the availability of books or other products from the Accentos bookstore. Once the products have been consulted and located, they can be added to the shopping cart where there will be the possibility of reserving the book to pick it up in the store or buying directly through the website, through payments such as PSE, Wompi, among others. In addition to this, the user can select whether to receive notification.
