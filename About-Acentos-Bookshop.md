@@ -1,2 +1,0 @@
-In its showcases you can see national and international titles. This is the EAFIT Bookstore, the space where you can find a wide variety of titles from the Editorial Fund and the most important national and international publishers.
-Its mission is to support the intellectual and cultural development of the university community and the community in general, through an excellent and varied offer of books in different academic and literary areas, published by the EAFIT Editorial Fund and the most important national and international publishers.
