@@ -4,3 +4,15 @@ In its showcases you can see national and international titles. This is the EAFI
 Accentos is a bookstore located at EAFIT University, whose main function is to sell books and other materials. In this project we seek to develop a web application that will allow you to register or enter as an anonymous user, to check the availability of books or other products from the Accentos bookstore. Once the products have been consulted and located, they can be added to the shopping cart where there will be the possibility of reserving the book to pick it up in the store or buying directly through the website, through payments such as PSE, Wompi, among others. In addition to this, the user can select whether to receive notification.
 # Product vision
 It is a service for Acentos bookshop customers who do not have the possibility to search or buy a book in a physical store. It is called AccentosPage and it is a web page that will allow to search, reserve and buy books or more products from anywhere. Unlike going to the physical store, our service will help the customer save time and effort when looking for or buying a book.
+
+Título de la Tabla
+==================
+
+| Product Vision                                  |
+|:----------------------------------------------:|
+| Encabezado 1 | Encabezado 2 | Encabezado 3 |
+|:------------|:-----------:|------------:|
+| Celda 1A    | Celda 1B    | Celda 1C    |
+| Celda 2A    | Celda 2B    | Celda 2C    |
+| Celda 3A    | Celda 3B    | Celda 3C    |
+
