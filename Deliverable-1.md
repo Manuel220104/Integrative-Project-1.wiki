@@ -13,5 +13,6 @@
 ## 3.2 functions
 ## 3.3 Usability Requirements
 ## 3.4 Performance requirements
+Requirements link: https://shorturl.at/hqZ89
 ## 3.5 Logical database requirements
 ## 3.6 Design constraints
