@@ -12,8 +12,10 @@ It is a service for Acentos bookshop customers who do not have the possibility t
 
 | Target Group| Needs | Product | Business Goal|
 |:------------|:-----------:|------------:|------------:|
-| Celda 1A    | Celda 1B    | Celda 1C    | Celda 1C    |
-| Celda 2A    | Celda 2B    | Celda 2C    | Celda 1C    |
-| Celda 3A    | Celda 3B    | Celda 3C    | Celda 1C    |
+| Admin | good visualization of products|web page| easy and simple way to see the products   |
+| Clients    | modify inventory| responsive web design|  more clients interest |
+| Employees    | be able to reserve a products  | intuitive to use |  manage the request of the clients more efficiently    |
+
+
 
 
