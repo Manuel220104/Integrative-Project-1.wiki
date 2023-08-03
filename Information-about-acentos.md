@@ -9,8 +9,7 @@ Product Vision Board
 ### Vision
 
 It is a service for Acentos bookshop customers who do not have the possibility to search or buy a book in a physical store. It is called AccentosPage and it is a web page that will allow the client to search, reserve and buy books or more products from anywhere. Unlike going to the physical store, our service will help the customer save time and effort when looking for or buying a book.
-
-![](https://files.fm/u/uvmksx883)
+![mama](https://www.google.com/search?sca_esv=553327615&sxsrf=AB5stBgsVeBxlET53l6r90WxYUHNswaaZQ:1691033108630&q=imagenes&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjN5Pidxb-AAxUzSjABHdCQDNQQ0pQJegQIChAB&biw=2240&bih=1233&dpr=0.75#imgrc=055CBaOvbQ9eOM)
 
 ## Requirements
 
