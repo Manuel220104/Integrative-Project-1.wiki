@@ -10,11 +10,7 @@ Product Vision Board
 
 It is a service for Acentos bookshop customers who do not have the possibility to search or buy a book in a physical store. It is called AccentosPage and it is a web page that will allow the client to search, reserve and buy books or more products from anywhere. Unlike going to the physical store, our service will help the customer save time and effort when looking for or buying a book.
 
-| Target Group| Needs | Product | Business Goal|
-|:------------|:-----------:|------------:|------------:|
-| Admin | good visualization of products|web page| easy and simple way to see the products   |
-| Clients    | modify inventory| responsive web design|  more clients interest |
-| Employees    | be able to reserve a products  | intuitive to use |  manage the request of the clients more efficiently    |
+![](https://files.fm/u/uvmksx883)
 
 ## Requirements
 
