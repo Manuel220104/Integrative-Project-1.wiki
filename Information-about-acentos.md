@@ -53,6 +53,6 @@ Product Vision Board
 
 * RF20: The system could	provide the administrator with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number.
 
-# Moscow Requirment
+# MoSCoW Requirment
 
 # Domain Model
