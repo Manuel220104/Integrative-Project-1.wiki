@@ -21,7 +21,7 @@ I will be talking with the product owner about the project idea.
 **Question 3: Are there any obstacles in the way?**
 
 Yes, one of the obstacles is the learning curve of Django, but I'm researching and reading the documentation to overcome it.
-
+***
 **Manuel Arango Gomez**
 
 **Question 1: What did you do last week?**
@@ -50,6 +50,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 
 **Question 3: Are there any obstacles in the way?**
 
+***
+
 **Manuel Arango Gomez**
 
 **Question 1: What did you do last week?**
@@ -69,6 +71,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 
 **Question 3: Are there any obstacles in the way?**
 
+***
+
 **Manuel Arango Gomez**
 
 **Question 1: What did you do last week?**
@@ -86,6 +90,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 **Question 2: What are you going to do this week?**
 
 **Question 3: Are there any obstacles in the way?**
+
+***
 
 **Manuel Arango Gomez**
 
@@ -105,6 +111,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 
 **Question 3: Are there any obstacles in the way?**
 
+***
+
 **Manuel Arango Gomez**
 
 **Question 1: What did you do last week?**
@@ -122,6 +130,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 **Question 2: What are you going to do this week?**
 
 **Question 3: Are there any obstacles in the way?**
+
+***
 
 **Manuel Arango Gomez**
 
@@ -141,6 +151,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 
 **Question 3: Are there any obstacles in the way?**
 
+***
+
 **Manuel Arango Gomez**
 
 **Question 1: What did you do last week?**
@@ -158,6 +170,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 **Question 2: What are you going to do this week?**
 
 **Question 3: Are there any obstacles in the way?**
+
+***
 
 **Manuel Arango Gomez**
 
@@ -177,6 +191,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 
 **Question 3: Are there any obstacles in the way?**
 
+***
+
 **Manuel Arango Gomez**
 
 **Question 1: What did you do last week?**
@@ -194,6 +210,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 **Question 2: What are you going to do this week?**
 
 **Question 3: Are there any obstacles in the way?**
+
+***
 
 **Manuel Arango Gomez**
 
@@ -213,6 +231,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 
 **Question 3: Are there any obstacles in the way?**
 
+***
+
 **Manuel Arango Gomez**
 
 **Question 1: What did you do last week?**
@@ -230,6 +250,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 **Question 2: What are you going to do this week?**
 
 **Question 3: Are there any obstacles in the way?**
+
+***
 
 **Manuel Arango Gomez**
 
@@ -249,6 +271,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 
 **Question 3: Are there any obstacles in the way?**
 
+***
+
 **Manuel Arango Gomez**
 
 **Question 1: What did you do last week?**
@@ -266,6 +290,8 @@ Yes, one of the obstacles is the learning curve of Django, but I'm researching a
 **Question 2: What are you going to do this week?**
 
 **Question 3: Are there any obstacles in the way?**
+
+***
 
 **Manuel Arango Gomez**
 
