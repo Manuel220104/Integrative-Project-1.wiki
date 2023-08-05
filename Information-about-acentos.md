@@ -9,8 +9,9 @@ Product Vision Board
 ### Vision
 
 ![Product Vision Board](https://lh3.googleusercontent.com/YNjyFebMcRQA7kM5zYqObclZKae22QiJtdJwtKqUji9chlUuR9GwPRAVqi_jBB39xjLGYAVTde_bUsQjqxKGodR6-R8C_nQITfnWagNv)
+# Sprint Planning
 
-## Requirements
+# Requirements
 
 * RF1: The system should	provide the user with the ability to create an Acentos account entering the name, last name, email, type of document, document number, username and password verifying that the email does exist, that the document number has a maximum of 10 digits, the username must be unique and finally the password must have more than 8 characters.
 
@@ -51,3 +52,5 @@ Product Vision Board
 * RF19: The system could	provide the administrator with the ability to add a new product into the system	as long as it is added with its respective description and the available quantity.
 
 * RF20: The system could	provide the administrator with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number.
+
+# Domain Model
