@@ -1,5 +1,5 @@
-# Weekly Meeting Reports
-The "Weekly Meeting Summaries" section provides a concise record of each week's discussions, decisions, and action items. It ensures transparency, accountability, and easy reference for team members and stakeholders, fostering effective communication and progress tracking.
+# Weekly Reports
+Section provides a concise record of each week's discussions, decisions, and action items. It ensures transparency, accountability, and easy reference for team members and stakeholders, fostering effective communication and progress tracking.
 
 ## Week 2
 **Nicolas Tovar Almanza**
@@ -38,3 +38,11 @@ I will be talking with the product owner about the project idea.
 
 Yes, one of the obstacles is the learning curve of Django, but I'm researching and reading the documentation to overcome it.
 
+# Sprint Retrospective
+
+Section provides a comprehensive analysis of each sprint, aiming to enhance our process and practices within the group. By carefully examining the outcomes of each sprint, we gain valuable insights into our strengths and weaknesses, allowing us to identify and overcome obstacles that hinder our progress. This critical review serves as a catalyst for continuous improvement, enabling us to optimize our performance and achieve greater efficiency and success in future endeavors.
+
+## Sprint 1
+## Sprint 2
+## Sprint 3
+## Sprint 4
