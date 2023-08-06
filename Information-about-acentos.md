@@ -4,11 +4,11 @@ In its showcases you can see national and international titles. This is the EAFI
 Accentos is a bookstore located at EAFIT University, whose main function is to sell books and other materials. In this project we seek to develop a web application that will allow you to register or enter as an anonymous user, to check the availability of books or other products from the Accentos bookstore. Once the products have been consulted and located, they can be added to the shopping cart where there will be the possibility of reserving the book to pick it up in the store or buying directly through the web and selecting that it be sent to your location, through payments like PSE, Wompi, among others. others. In addition to this, the user can select whether to receive notification.
 
 
-Product Vision Board
-==================
-### Vision
+# Product Vision Board
 
-![Product Vision Board](https://lh3.googleusercontent.com/YNjyFebMcRQA7kM5zYqObclZKae22QiJtdJwtKqUji9chlUuR9GwPRAVqi_jBB39xjLGYAVTde_bUsQjqxKGodR6-R8C_nQITfnWagNv)
+![ProductVisionBoard](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/5f21c4b0-4f46-4022-9f14-cc19f2ef3503)
+
+
 # Sprint Planning
 
 # Requirements
