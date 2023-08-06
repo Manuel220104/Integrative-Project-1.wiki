@@ -54,5 +54,13 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 * RF20: The system could	provide the administrator with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number.
 
 # MoSCoW Requirment
+### M - Must have
+
+* RF3: The system shall provide the user with the ability to search products by their name, category, and language, verifying that it is well written and that it matches the name or category.
+
+* RF4: The system should provide the user with the ability to check the availability of products which are in inventory, as long as the product exist in the store.
+
+
+
 
 # Domain Model
