@@ -23,9 +23,9 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 * RF5: The system shall provide the user with the ability to select all the products they want which will be stored in the shopping cart, as long as the product exist in the store.
 
-* Rf6: After the user has logged in and selected a product	The system should provide the user with the ability to reserve the products they want for 3 days, after these 3 days the reservation will be canceled, as long as the product is available in the store.
+Rf6: After the user has logged in, selected a product, added in the shopping cart, and selected the delivery option of pick up at the store	The system 	should 	 reserve the products they want to buy the user will have 3 business days to go to the physical store and pay for the product as long as the product is available in the store.
 
-* Rf7: After the user has logged in, select a product and reserve it the system should provide the user with the ability to pick up	the product at the store in the next 3 days, after these 3 days the reservation will be canceled, as long as the product is available in the store.
+* Rf7: After the user has logged in, select a product and reserve it the system should provide the user with the ability to pick up the product at the store in the next 3 days, after these 3 days the reservation will be canceled, as long as the product is available in the store.
 
 * RF8: After the user has logged in and selected a product the system should provide the user with the ability to buy the product from the web page and you shall select the payment method, it will be verified that the payment method is correct.
 
@@ -59,6 +59,12 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 * RF3: The system shall provide the user with the ability to search products by their name, category, and language, verifying that it is well written and that it matches the name or category.
 
 * RF4: The system should provide the user with the ability to check the availability of products which are in inventory, as long as the product exist in the store.
+
+* RF5: The system shall provide the user with the ability to select all the products they want which will be stored in the shopping cart, as long as the product exist in the store.
+
+* Rf6: After the user has logged in, selected a product, added in the shopping cart, and selected the delivery option of pick up at the store the system should reserve the products they want to buy the user will have 3 business days to go to the physical store and pay for the product as long as the product is available in the store.
+
+* 
 
 
 
