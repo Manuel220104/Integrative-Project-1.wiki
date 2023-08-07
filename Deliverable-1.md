@@ -78,3 +78,9 @@ https://eafit-my.sharepoint.com/:x:/g/personal/marangog3_eafit_edu_co/ERdHB16U6g
 
 ## 3.5 Logical database requirements
 ## 3.6 Design constraints
+
+# 4. Video
+
+
+# 5. Project management
+
