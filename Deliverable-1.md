@@ -18,6 +18,8 @@ The web application will also enable the user to view the description, author, p
 # 2. References
 # 3. Specific requirements
 ## 3.1 External interfaces
+NO APLICA
+
 ## 3.2 functions
 ## 3.3 Usability Requirements
 ## 3.4 Performance requirements
