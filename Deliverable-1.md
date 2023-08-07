@@ -14,10 +14,16 @@ The web application will also enable the user to view the description, author, p
 
 The product perspective of the "AccentosPage" web application revolves around its function as an expanded digital representation of the Accentos bookstore. This application serves as a virtual platform, offering users the opportunity to interact with the array of offerings available at the bookstore. Functioning autonomously from the existing inventory management software, its focus is on facilitating users' seamless exploration and engagement with the diverse range of products present within the physical store.
 
-Users, including those who choose to register within the system, can engage with the application in a manner reminiscent of navigating a traditional online bookstore. Upon entering the application, users encounter an intuitive interface designed to enable easy browsing through various book categories. These categories span a wide spectrum, encompassing subjects like music, art, technology, physics, mathematics, history, and more. Users have the ability to refine their search using criteria such as title, author, or category, streamlining the process of locating specific books of interest. Each book listing offers comprehensive details, including the author's name, book description, publisher, language, and price.
+Users, including those who choose to register within the system, can engage with the application in a manner reminiscent of navigating a traditional online bookstore. Upon entering the application, users encounter an intuitive interface designed to enable easy browsing through various book categories. These categories span a wide spectrum, encompassing subjects like music, art, technology, physics, mathematics, history, and more.
 
 ### 1.3.2 Product functions
+
+The "AccentosPage" web application serves roles by catering to the needs of both customers and administrators. For customers, they can create accounts on the platform, facilitating streamlined purchasing, order tracking, and recommendations based on their reading preferences. The application presents an intuitive interface where they can effortlessly explore the extensive catalog of the Accentos bookstore. Users have the ability to search for specific books using criteria such as title, author, and category, facilitating a seamless browsing experience. They can delve into comprehensive book details, encompassing descriptions, authors, publishers, languages, and prices. This empowers users to make informed decisions before proceeding to add chosen items to their virtual shopping cart and proceed with their chosen payment method.
+
+Moreover, the "AccentosPage" platform extends its functionality to administrators, granting them privileged access to oversee and manage the system's operations. Administrators are empowered to perform essential tasks such as adding new products, modifying existing listings, and removing items that are no longer available. This functionality ensures the accuracy and relevance of the catalog. Additionally, administrators possess the capability to create and manage other administrators, ensuring the seamless operation of the application. By providing these administrative controls, the "AccentosPage" web application enhances its usability and maintainability, contributing to a comprehensive and efficient online shopping experience for both customers and the administrative team.
+
 ### 1.3.3 User characteristics
+
 ### 1.3.4 Limitations
 ## 1.4 Definitions
 # 2. References
