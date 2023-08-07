@@ -61,6 +61,8 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 * RF24: The system could identify if the account created belongs to someone from the EAFIT community to show the different discounts they have as long as they belong to the EAFIT community.
 
+* RF25: The system won’t provide the user with the ability to add a new administrator in to the system.
+
 
 # MoSCoW Requirment
 ### M - Must have
@@ -89,6 +91,38 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 * RF23: The system shall provide the administrator with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number.
 
+### S - Should have 
+ 
+* RF6: After the user has selected a product the system shall provide the user with the ability to select the amount you want to add to the shopping cart of the selected product, as long as the amount exist in the inventory.
+
+* RF9: After the user has selected the shopping cart the system shall provide the user with the ability to modify the number of products as long as the quantity is greater than one.
+
+* RF6: After the user has selected a product the system shall provide the user with the ability to select the amount you want to add to the shopping cart of the selected product, as long as the amount exist in the inventory.
+
+* RF7: After the user has selected a product the system shall provide the user with the ability to select the amount you want to add to the shopping cart of the selected product, as long as the amount exist in the inventory.
+
+* RF8: After the user has added all the products they want to the shopping cart and selected the shopping cart the system shall provide the user with the ability to see the information of all the products that have been added such as the name, the amount, the book cover, its price and the subtotal to pay,	as long as the user has added products to the shopping cart.
+
+* RF9: After the user has selected the shopping cart the system shall provide the user with the ability to modify the number of products as long as the quantity is greater than one.
+
+* RF10: After the user has selected the shopping cart the system could provide the user with the ability to select to continue with the purchase of the products, If the client is already registered in the system, they will be allowed to continue, otherwise they must create an account to continue with the payment process.
+
+* RF11: After the user has selected to continue with the purchase of the products the system could provide the user with the ability to enter the personal information like the name, surname, email, phone number, document type and the document number, which must match the information with which user registered and that the document has more than 10 digits.
+
+* RF12: After the user has selected to continue with the purchase of the products the system could provide the user with the ability to select the delivery type that would be, pick up at the store or have it sent, it will be verified that have selected some of the options to be able to continue with the purchase process.
+
+* RF13: If the user selects the delivery type of have it sent the system could provide the user with the ability to enter the location 	entering the municipality, the city and the address where the order should be delivered, verifying that the municipality and the city coincide.
+
+* RF14: After the user has selected to continue with the purchase of the products, entered the personal data and the delivery type, the system could provide the user with the ability to select the payment method, like PSE or Wompi, verifying that the user has selected a payment gateway.
+
+### C - Could have 
+
+* RF20: The system shall provide the administrator with the ability to see the most wanted products and best sellers	verifying the search of users and products sold.
+
+* RF24: The system could identify if the account created belongs to someone from the EAFIT community to show the different discounts they have as long as they belong to the EAFIT community.
+
+### W - Won't have 
+RF25: The system won’t provide the user with the ability to add a new administrator in to the system.
 
 
 # Domain Model
