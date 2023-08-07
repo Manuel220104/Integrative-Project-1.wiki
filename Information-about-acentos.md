@@ -13,13 +13,13 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 # Requirements
 
-* RF1: The system should	provide the user with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than 8 characters and if they selected that belong to the university of EAFIT the mail will be verified.
+* RF1: The system shall provide the user with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than 8 characters and if they selected that belong to the university of EAFIT the mail will be verified.
 
-* RF2: After the user has created an account the system should provide the user with the ability to log into the system using their email and password, which must match the information with which the user registered.
+* RF2: After the user has created an account the system shall provide the user with the ability to log into the system using their email and password, which must match the information with which the user registered.
 
 * RF3: The system shall provide the user with the ability to search products by their name, category, author, and ISBN verifying that it is well written and that it matches the name, the category, the author, or the ISBN.
 
-* RF4: The system shall provide the user with the ability to check 	the availability of products which are in the catalog, as long as the product exist in the catalog.
+* RF4: The system shall provide the user with the ability to check the availability of products which are in the catalog, as long as the product exist in the catalog.
 
 * RF5: The system shall provide the user with the ability to qualify a product with a number of stars where the maximum satisfaction is 5 stars and the minimum is 1, as long as they have an account created.
 
@@ -31,7 +31,7 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 * RF9: After the user has selected the shopping cart the system shall provide the user with the ability to modify the number of products as long as the quantity is greater than one.
 
-* RF10: After the user has selected the shopping cart the system 	could provide the user with the ability to select to continue with the purchase of the products, If the client is already registered in the system, they will be allowed to continue, otherwise they must create an account to continue with the payment process.
+* RF10: After the user has selected the shopping cart the system could provide the user with the ability to select to continue with the purchase of the products, If the client is already registered in the system, they will be allowed to continue, otherwise they must create an account to continue with the payment process.
 
 * RF11: After the user has selected to continue with the purchase of the products the system could provide the user with the ability to enter the personal information like the name, surname, email, phone number, document type and the document number, which must match the information with which user registered and that the document has more than 10 digits.
 
@@ -65,9 +65,9 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 # MoSCoW Requirment
 ### M - Must have
 
-* RF1: The system should	provide the user with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than 8 characters and if they selected that belong to the university of EAFIT the mail will be verified.
+* RF1: The system shall provide the user with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than 8 characters and if they selected that belong to the university of EAFIT the mail will be verified.
 
-* RF2: After the user has created an account the system should provide the user with the ability to log into the system using their email and password, which must match the information with which the user registered.
+* RF2: After the user has created an account the system shall provide the user with the ability to log into the system using their email and password, which must match the information with which the user registered.
 
 * RF3: The system shall provide the user with the ability to search products by their name, category, author, and ISBN verifying that it is well written and that it matches the name, the category, the author, or the ISBN.
 
