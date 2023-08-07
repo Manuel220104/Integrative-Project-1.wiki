@@ -21,6 +21,8 @@ The web application will also enable the user to view the description, author, p
 ## 3.2 functions
 ## 3.3 Usability Requirements
 ## 3.4 Performance requirements
-Requirements link: https://shorturl.at/hqZ89
+
+https://eafit-my.sharepoint.com/:x:/g/personal/marangog3_eafit_edu_co/ERdHB16U6gRFjqpL1I1GCTIB7MhaCKDjsgdRqwCQB0OOyg?e=Zmoe7L
+
 ## 3.5 Logical database requirements
 ## 3.6 Design constraints
