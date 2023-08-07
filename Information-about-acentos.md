@@ -61,8 +61,6 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 * RF24: The system could identify if the account created belongs to someone from the EAFIT community to show the different discounts they have as long as they belong to the EAFIT community.
 
-* RF25: The system won’t provide the user with the ability to add a new administrator in to the system.
-
 
 # MoSCoW Requirment
 ### M - Must have
@@ -122,7 +120,7 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 * RF24: The system could identify if the account created belongs to someone from the EAFIT community to show the different discounts they have as long as they belong to the EAFIT community.
 
 ### W - Won't have 
-RF25: The system won’t provide the user with the ability to add a new administrator in to the system.
+* The system won’t provide the user with the ability to add a new administrator in to the system.
 
 
 # Domain Model
