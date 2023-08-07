@@ -65,15 +65,29 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 # MoSCoW Requirment
 ### M - Must have
 
-* RF3: The system shall provide the user with the ability to search products by their name, category, and language, verifying that it is well written and that it matches the name or category.
+* RF1: The system should	provide the user with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than 8 characters and if they selected that belong to the university of EAFIT the mail will be verified.
 
-* RF4: The system should provide the user with the ability to check the availability of products which are in inventory, as long as the product exist in the store.
+* RF2: After the user has created an account the system should provide the user with the ability to log into the system using their email and password, which must match the information with which the user registered.
 
-* RF5: The system shall provide the user with the ability to select all the products they want which will be stored in the shopping cart, as long as the product exist in the store.
+* RF3: The system shall provide the user with the ability to search products by their name, category, author, and ISBN verifying that it is well written and that it matches the name, the category, the author, or the ISBN.
 
-* Rf6: After the user has logged in, selected a product, added in the shopping cart, and selected the delivery option of pick up at the store the system should reserve the products they want to buy the user will have 3 business days to go to the physical store and pay for the product as long as the product is available in the store.
+* RF4: The system shall provide the user with the ability to check 	the availability of products which are in the catalog, as long as the product exist in the catalog.
 
-* 
+* RF5: The system shall provide the user with the ability to qualify a product with a number of stars where the maximum satisfaction is 5 stars and the minimum is 1, as long as they have an account created.
+
+* RF15: The system shall show all the recommended products by collecting the information about the most searched and best-selling products.
+
+* RF16: The system shall	show all the discounts available	for each product as long as the product exist in the catalog.
+
+* RF17: The system shall	show the bestselling products as long as the product exist in the catalog.
+
+* RF18: The system shall be connected with a database to catalog the information of the inventory, the registered users, and the administrators.
+
+* RF21: The system shall provide the administrator with the ability to add a new product into the system,	as long as it is added with its respective description and the available quantity.
+
+* RF22: The system shall	provide the administrator with the ability to modify an existing product where they can modify the characteristics of the product such as its name, quantities, book cover, price, author, description and the RSBN.
+
+* RF23: The system shall provide the administrator with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number.
 
 
 
