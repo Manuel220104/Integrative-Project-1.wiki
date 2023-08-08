@@ -120,7 +120,7 @@ Does not apply to our project
 ## 3.3 Usability Requirements
 ## 3.4 Performance requirements
 
-https://eafit-my.sharepoint.com/:x:/g/personal/marangog3_eafit_edu_co/ERdHB16U6gRFjqpL1I1GCTIB7MhaCKDjsgdRqwCQB0OOyg?e=Zmoe7L
+> https://shorturl.at/admDW
 
 ## 3.5 Logical database requirements
 ## 3.6 Design constraints
@@ -130,4 +130,4 @@ https://eafit-my.sharepoint.com/:x:/g/personal/marangog3_eafit_edu_co/ERdHB16U6g
 
 # 5. Project management
 
-> *https://github.com/users/Manuel220104/projects/4
+> https://github.com/users/Manuel220104/projects/4
