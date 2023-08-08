@@ -18,15 +18,34 @@ Users, including those who choose to register within the system, can engage with
 
 ### 1.3.2 Product functions
 
-The "AccentosPage" web application serves roles by catering to the needs of both customers and administrators. For customers, they can create accounts on the platform, facilitating streamlined purchasing, order tracking, and recommendations based on their reading preferences. The application presents an intuitive interface where they can effortlessly explore the extensive catalog of the Accentos bookstore. Users have the ability to search for specific books using criteria such as title, author, and category, facilitating a seamless browsing experience. They can delve into comprehensive book details, encompassing descriptions, authors, publishers, languages, and prices. This empowers users to make informed decisions before proceeding to add chosen items to their virtual shopping cart and proceed with their chosen payment method.
+The "AccentosPage" web application serves roles by catering to the needs of both customers and administrators
 
-Moreover, the "AccentosPage" platform extends its functionality to administrators, granting them privileged access to oversee and manage the system's operations. Administrators are empowered to perform essential tasks such as adding new products, modifying existing listings, and removing items that are no longer available. This functionality ensures the accuracy and relevance of the catalog. Additionally, administrators possess the capability to create and manage other administrators, ensuring the seamless operation of the application. By providing these administrative controls, the "AccentosPage" web application enhances its usability and maintainability, contributing to a comprehensive and efficient online shopping experience for both customers and the administrative team.
+## Functions for Customers:
+- Account Creation and Management: Customers can create personal accounts on the platform, enabling them to save preferences.
+- Intuitive Catalog Exploration: Customers can seamlessly explore the extensive catalog of the Accentos bookstore.
+- Advanced Search Options: Customers can search for specific books using filters like title, author, category, etc.
+- Comprehensive Book Details: Users can access detailed information about each book, including descriptions, authors, publishers, languages, and prices.
+- Personalized Recommendations: The application offers book recommendations based on customers reading preferences and previous purchases.
+- Virtual Shopping Cart: Customers can add selected items to their virtual shopping cart and review their choices before purchasing.
+- Choice of Delivery Method: Customers can choose whether to have their purchases delivered to their preferred address or collected in-store.
+- Effortless Purchasing: Customers can easily purchase books and other products online using various payment methods.
+
+## Functions for Administrators:
+- Product Management: Administrators can add new products to the catalog, keeping it updated with the latest offerings. They can modify existing product listings to ensure accuracy and relevance. Items that are no longer available can be removed from the catalog.
+- Administrative User Creation: Administrators can create and manage other administrative accounts, ensuring smooth application operation
+- Order Management: Administrators can oversee and manage customer orders, ensuring a streamlined process from purchase to delivery
 
 ### 1.3.3 User characteristics
 
+The users of the "AccentosPage" web application encompass a diverse range of individuals. They include students, professors, university staff, and anyone know Acentos library. Additionally, the application targets individuals who are book enthusiasts and have an interest in diverse topics such as music, art, technology, physics, mathematics, history, and more. The user base is not restricted by age, as people of all ages who enjoy reading are welcome. The application caters to who seek convenient access to a wide array of reading materials and other product that contain the library.
+
 ### 1.3.4 Limitations
+
+The "AccentosPage" web application is designed with certain limitations in mind. One limitation involves the integration with the existing inventory management software used by the bookstore. While the application aims to provide users with real-time catalog information, it cannot directly sync with the current inventory system, thus requiring manual updates. Additionally, add payment methods might not be fully supported due to technical constraints or legal considerations. The scope of the project prioritizes the user experience of browsing and exploring the current catalog, potentially leading to some features, like advanced payment options, being addressed in future iterations.
+
 ## 1.4 Definitions
 # 2. References
+
 # 3. Specific requirements
 ## 3.1 External interfaces
 Does not apply to our project
