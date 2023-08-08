@@ -58,9 +58,9 @@ The "AccentosPage" web application is designed with certain limitations in mind.
 - SEARCH ENGINE OPTIMIZATION SEO: methods of making sure that the address of a website is shown near the top of the list of results of an internet search
 
 ### 2. References
-_ LIBRARY - BOOK - CATALOGUE - WEB PAGE - E-COMMERCE - DATABASE - USER - ADMINISTER - USER INTERFACE UI - USER EXPERIENCE UE - SEARCH ENGINE OPTIMIZATION SEO| definition in the Cambridge English Dictionary. (n.d.). https://dictionary.cambridge.org/us/dictionary/english/library _
+* LIBRARY - BOOK - CATALOGUE - WEB PAGE - E-COMMERCE - DATABASE - USER - ADMINISTER - USER INTERFACE UI - USER EXPERIENCE UE - SEARCH ENGINE OPTIMIZATION SEO| definition in the Cambridge English Dictionary. (n.d.). https://dictionary.cambridge.org/us/dictionary/english/library *
 
-_ RESPONSIVE WEB DESIGN - MozDevNet. (n.d.). - Learn Web Development: MDN. Learn web development | MDN. https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design _
+* RESPONSIVE WEB DESIGN - MozDevNet. (n.d.). - Learn Web Development: MDN. Learn web development | MDN. https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design *
 
 # 3. Specific requirements
 ## 3.1 External interfaces
