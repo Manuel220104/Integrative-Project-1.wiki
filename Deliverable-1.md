@@ -20,7 +20,7 @@ Users, including those who choose to register within the system, can engage with
 
 The "AccentosPage" web application serves roles by catering to the needs of both customers and administrators
 
-****Functions for Customers:
+**Functions for Customers:**
 - Account Creation and Management: Customers can create personal accounts on the platform, enabling them to save preferences.
 - Intuitive Catalog Exploration: Customers can seamlessly explore the extensive catalog of the Accentos bookstore.
 - Advanced Search Options: Customers can search for specific books using filters like title, author, category, etc.
@@ -30,7 +30,7 @@ The "AccentosPage" web application serves roles by catering to the needs of both
 - Choice of Delivery Method: Customers can choose whether to have their purchases delivered to their preferred address or collected in-store.
 - Effortless Purchasing: Customers can easily purchase books and other products online using various payment methods.
 
-****Functions for Administrators:
+**Functions for Administrators:**
 - Product Management: Administrators can add new products to the catalog, keeping it updated with the latest offerings. They can modify existing product listings to ensure accuracy and relevance. Items that are no longer available can be removed from the catalog.
 - Administrative User Creation: Administrators can create and manage other administrative accounts, ensuring smooth application operation
 - Order Management: Administrators can oversee and manage customer orders, ensuring a streamlined process from purchase to delivery
