@@ -44,22 +44,23 @@ The users of the "AccentosPage" web application encompass a diverse range of ind
 The "AccentosPage" web application is designed with certain limitations in mind. One limitation involves the integration with the existing inventory management software used by the bookstore. While the application aims to provide users with real-time catalog information, it cannot directly sync with the current inventory system, thus requiring manual updates. Additionally, add payment methods might not be fully supported due to technical constraints or legal considerations. The scope of the project prioritizes the user experience of browsing and exploring the current catalog, potentially leading to some features, like advanced payment options, being addressed in future iterations.
 
 ## 1.4 Definitions  
-LIBRARY: a building, room, or organization that has a collection of books, documents, music, and sometimes things such as tools or artwork, for people to borrow, usually without paymen
-BOOK: a written text that can be published in printed or electronic form
-CATALOGUE: a book with a list of all the goods that you can buy from a shop
-E-COMMERCE: the business of buying and selling goods and services on the internet. E-commerce is short for electronic commerce
-DATABASE: a large amount of information stored in a computer system in such a way that it can be easily looked at or changed
-USER: someone who uses a product, machine, or service
-ADMINISTER: to control the operation or arrangement of something
-USER INTERFACE UI: the way in which the information on a computer, phone, etc. and instructions on how to use it are arranged on the screen and shown to the user
-USER EXPERIENCE UE: the experience of someone using a product, system, or service, for example whether he or she finds it enjoyable and easy to use
-RESPONSIVE WEB DESIGN RWD: is a design approach that addresses the range of devices and device sizes, enabling automatic adaption to the screen, whether the content is viewed on a tablet, phone, television, or watch
-SEARCH ENGINE OPTIMIZATION SEO: methods of making sure that the address of a website is shown near the top of the list of results of an internet search
+- LIBRARY: a building, room, or organization that has a collection of books, documents, music, and sometimes things such as tools or artwork, for people to borrow, usually without paymen
+- BOOK: a written text that can be published in printed or electronic form
+- CATALOGUE: a book with a list of all the goods that you can buy from a shop
+- WEB PAGE: a page of information on the internet about a particular subject, that forms (a part of) a website
+- E-COMMERCE: the business of buying and selling goods and services on the internet. E-commerce is short for electronic commerce
+- DATABASE: a large amount of information stored in a computer system in such a way that it can be easily looked at or changed
+- USER: someone who uses a product, machine, or service
+- ADMINISTER: to control the operation or arrangement of something
+- USER INTERFACE UI: the way in which the information on a computer, phone, etc. and instructions on how to use it are arranged on the screen and shown to the user
+- USER EXPERIENCE UE: the experience of someone using a product, system, or service, for example whether he or she finds it enjoyable and easy to use
+- RESPONSIVE WEB DESIGN RWD: is a design approach that addresses the range of devices and device sizes, enabling automatic adaption to the screen, whether the content is viewed on a tablet, phone, television, or watch
+- SEARCH ENGINE OPTIMIZATION SEO: methods of making sure that the address of a website is shown near the top of the list of results of an internet search
 
 ### 2. References
-LIBRARY - BOOK - CATALOGUE - E-COMMERCE - DATABASE - USER - ADMINISTER - USER INTERFACE UI - USER EXPERIENCE UE - SEARCH ENGINE OPTIMIZATION SEO| definition in the Cambridge English Dictionary. (n.d.). https://dictionary.cambridge.org/us/dictionary/english/library 
+_ LIBRARY - BOOK - CATALOGUE - WEB PAGE - E-COMMERCE - DATABASE - USER - ADMINISTER - USER INTERFACE UI - USER EXPERIENCE UE - SEARCH ENGINE OPTIMIZATION SEO| definition in the Cambridge English Dictionary. (n.d.). https://dictionary.cambridge.org/us/dictionary/english/library _
 
-RESPONSIVE WEB DESIGN - MozDevNet. (n.d.). - Learn Web Development: MDN. Learn web development | MDN. https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design 
+_ RESPONSIVE WEB DESIGN - MozDevNet. (n.d.). - Learn Web Development: MDN. Learn web development | MDN. https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design _
 
 # 3. Specific requirements
 ## 3.1 External interfaces
