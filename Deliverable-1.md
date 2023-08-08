@@ -44,7 +44,7 @@ The users of the "AccentosPage" web application encompass a diverse range of ind
 The "AccentosPage" web application is designed with certain limitations in mind. One limitation involves the integration with the existing inventory management software used by the bookstore. While the application aims to provide users with real-time catalog information, it cannot directly sync with the current inventory system, thus requiring manual updates. Additionally, add payment methods might not be fully supported due to technical constraints or legal considerations. The scope of the project prioritizes the user experience of browsing and exploring the current catalog, potentially leading to some features, like advanced payment options, being addressed in future iterations.
 
 ## 1.4 Definitions
-# 2. References
+### 2. References
 
 # 3. Specific requirements
 ## 3.1 External interfaces
