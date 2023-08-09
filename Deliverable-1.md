@@ -119,19 +119,27 @@ Doesn't apply to our project
 
 ## 3.3 Usability Requirements
 
-* RFU1: The system should provide users with the ability to search for and find a book by its title, category, or author in less than 10 seconds.
+* UR1: The system should provide users with the ability to intuitively search for books by title, author, and category and find relevant results in no more than 10 seconds. 
 
-* RFU2: The system should load book images, descriptions, categories, authors, and prices in less than 2 seconds.
+* UR2: The ststem shall have the search bar located in a visible and accessible place on all pages to facilitate continuous search while browsing.
 
-* RFU3: The system should provide users with the ability to register a new account with an email and password, a process that should not take more than 5 minutes.
+* UR3: The system should provide users with the ability to register a new account with an email and password, a process that should not take the user more than 5 minutes.
 
-* RFU4: The system should load the homepage of the website in a maximum of 3
+* UR4: The system should provide the users  with the ability to acces detailed information for each book, including images, descriptions, prices, and reviews, on a page that is easy to read and understand.
 
-* RFU5: The system should make users feel that the navigation and structure of the website are intuitive and easy to understand.
+* UR5: The system should make users feel that the navigation and structure of the website are intuitive and easy to understand.
 
 ## 3.4 Performance requirements
 
-> https://shorturl.at/admDW
+* PR1: The system shall be able to simultaneously handle at least 1000 book searches, in a 1 minute period without significant degradation in response speed.
+
+* PR2: The system shall have an average response time for searching for a book, which should be less than 2 seconds, even at times of high demand.
+
+* PR3: The system shall be able to handle at least 300 concurrent users browsing and viewing products without experiencing noticeable page load delays.
+
+* PR4: The system have an average time for a registered user to log into your account, which should not exceed 2 seconds.
+
+* PR5: The system shall authenticate new users and display the custom home page, within 3 seconds of account creation.
 
 ## 3.5 Logical database requirements
 ## 3.6 Design constraints
