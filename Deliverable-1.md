@@ -142,7 +142,24 @@ Doesn't apply to our project
 * PR5: The system shall authenticate new users and display the custom home page, within 3 seconds of account creation.
 
 ## 3.5 Logical database requirements
+
+* LDR1: The database should store up-to-date information on the books available in inventory, including details such as title, author, category, description, price, and quantity in stock.
+
+* LDR2: The database must store the information of registered users, including names, email addresses, encrypted passwords and contact details.
+
+* LDR3: The database should temporarily hold each user's shopping cart information, including selected books and quantities, while the user navigates and makes changes to their selection.
+
+* LDR4: The database must store information about authors, categories and names of books to facilitate navigation and search for users by literary gender.
+
+* LDR5: The database should store book cover images and other multimedia content related to the products to display visually appealing in the application.
+
 ## 3.6 Design constraints
+
+* DC1: The web page design shall allow for scalability to handle an increase in the number of users and transactions as the user base grows.
+
+* DC2: The web page shall properly handle errors and exceptions, providing clear messages and guidance to users in case of problems.
+
+* DC3: The web page branding and visual design should follow consistent design guidelines across all pages and elements, while maintaining a cohesive, professional appearance.
 
 # 4. Video
 
