@@ -64,7 +64,7 @@ The "AccentosPage" web application is designed with certain limitations in mind.
 
 # 3. Specific requirements
 ## 3.1 External interfaces
-Does not apply to our project
+Doesn't apply to our project
 
 ## 3.2 functions
 
@@ -118,6 +118,17 @@ Does not apply to our project
 
 
 ## 3.3 Usability Requirements
+
+* RFU1: The system should provide users with the ability to search for and find a book by its title, category, or author in less than 10 seconds.
+
+* RFU2: The system should load book images, descriptions, categories, authors, and prices in less than 2 seconds.
+
+* RFU3: The system should provide users with the ability to register a new account with an email and password, a process that should not take more than 5 minutes.
+
+* RFU4: The system should load the homepage of the website in a maximum of 3
+
+* RFU5: The system should make users feel that the navigation and structure of the website are intuitive and easy to understand.
+
 ## 3.4 Performance requirements
 
 > https://shorturl.at/admDW
