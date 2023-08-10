@@ -9,9 +9,8 @@ We start the project
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What are you going to do this week?   |  We carry out the requirements of our system, We saw videos about django    |
+| Are there any obstacles in the way?    |  We will meet the product owner,   |
 
 ***
 **Manuel Arango Gomez**
