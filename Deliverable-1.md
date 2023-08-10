@@ -68,7 +68,7 @@ Doesn't apply to our project
 
 ## 3.2 functions
 
-* RF1: The system shall provide the user with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than 8 characters and if they selected that belong to the university of EAFIT the mail will be verified.
+* RF1: The system shall provide the user with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than 8 characters and if they selected that belong to the university of EAFIT, it will be verified that it belongs to the EAFIT community .
 
 * RF2: After the user has created an account the system shall provide the user with the ability to log into the system using their email and password, which must match the information with which the user registered.
 
