@@ -21,9 +21,9 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 * RF4: The system shall provide the user with the ability to check the availability of products which are in the catalog, as long as the product exist in the catalog.
 
-* RF5: The system shall provide the user with the ability to qualify a product with a number of stars where the maximum satisfaction is 5 stars and the minimum is 1, as long as they have an account created.
+* RF5: The system shall provide the users with the ability to select if they like a product or not by means of a button adding it to the products that the user likes, verifying that the button is on or off.
 
-* RF6: After the user has selected a product the system shall provide the user with the ability to select the amount you want to add to the shopping cart of the selected product, as long as the amount exist in the inventory.
+* RF6: After the user has selected a product they like, the system should provide the user  with the ability to  visualize, all the product that the users selected that he likes, verifying that the button is on or off.
 
 * RF7: After the user has selected a product the system shall provide the user with the ability to select the amount you want to add to the shopping cart of the selected product, as long as the amount exist in the inventory.
 
@@ -73,7 +73,8 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 * RF4: The system shall provide the user with the ability to check the availability of products which are in the catalog, as long as the product exist in the catalog.
 
-* RF5: The system shall provide the user with the ability to qualify a product with a number of stars where the maximum satisfaction is 5 stars and the minimum is 1, as long as they have an account created.
+* RF5: The system shall provide the users with the ability to select if they like a product or not by means of a button adding it to the products that the user likes, verifying that the button is on or off.
+
 
 * RF15: The system shall show all the recommended products by collecting the information about the most searched and best-selling products.
 
@@ -91,7 +92,7 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 ### S - Should have 
  
-* RF6: After the user has selected a product the system shall provide the user with the ability to select the amount you want to add to the shopping cart of the selected product, as long as the amount exist in the inventory.
+* RF6: After the user has selected a product they like, the system should provide the user  with the ability to  visualize, all the product that the users selected that he likes, verifying that the button is on or off.
 
 * RF9: After the user has selected the shopping cart the system shall provide the user with the ability to modify the number of products as long as the quantity is greater than one.
 
