@@ -78,43 +78,43 @@ Doesn't apply to our project
 
 * RF5: The system shall provide the users with the ability to select if they like a product or not by means of a button adding it to the products that the user likes, verifying that the button is on or off.
 
-*RF6: After the user has selected a product they like, the system should provide the user  with the ability to  visualize, all the product that the users selected that he likes, verifying that the button is on or off.
+* RF6: After the user has selected a product they like, the system should provide the user  with the ability to  visualize, all the product that the users selected that he likes, verifying that the button is on or off.
 
-* RF6: After the user has selected a product the system shall provide the users with the ability to select the amount you want to add to the shopping cart of the selected product, as long as the amount exist in the inventory.
+* RF7: After the user has selected a product the system shall provide the users with the ability to select the amount you want to add to the shopping cart of the selected product, as long as the amount exist in the inventory.
 
-* RF7: After the user has added all the products they want to the shopping cart and selected the shopping cart the system shall provide the users with the ability to see the information of all the products that have been added such as the name, the amount, the book cover, its price and the subtotal to pay,	as long as the user has added products to the shopping cart.
+* RF8: After the user has added all the products they want to the shopping cart and selected the shopping cart the system shall provide the users with the ability to see the information of all the products that have been added such as the name, the amount, the book cover, its price and the subtotal to pay,	as long as the user has added products to the shopping cart.
 
-* RF8: After the user has selected the shopping cart the system shall provide the users with the ability to modify the number of products as long as the quantity is greater than one.
+* RF9: After the user has selected the shopping cart the system shall provide the users with the ability to modify the number of products as long as the quantity is greater than one.
 
-* RF9: After the users has selected the shopping cart the system could provide the user with the ability to select to continue with the purchase of the products, If the client is already registered in the system, they will be allowed to continue, otherwise they must create an account to continue with the payment process.
+* RF10: After the users has selected the shopping cart the system could provide the user with the ability to select to continue with the purchase of the products, If the client is already registered in the system, they will be allowed to continue, otherwise they must create an account to continue with the payment process.
 
-* RF10: After the user has selected to continue with the purchase of the products the system could provide the users with the ability to enter the personal information like the name, surname, email, phone number, document type and the document number, which must match the information with which user registered and that the document has more than 10 digits.
+* RF11: After the user has selected to continue with the purchase of the products the system could provide the users with the ability to enter the personal information like the name, surname, email, phone number, document type and the document number, which must match the information with which user registered and that the document has more than 10 digits.
 
-* RF11: After the user has selected to continue with the purchase of the products the system could provide the users with the ability to select the delivery type that would be, pick up at the store or have it sent, it will be verified that have selected some of the options to be able to continue with the purchase process.
+* RF12: After the user has selected to continue with the purchase of the products the system could provide the users with the ability to select the delivery type that would be, pick up at the store or have it sent, it will be verified that have selected some of the options to be able to continue with the purchase process.
 
-* RF12: If the user selects the delivery type of have it sent the system could provide the users with the ability to enter the location entering the municipality, the city and the address where the order should be delivered, verifying that the municipality and the city coincide.
+* RF13: If the user selects the delivery type of have it sent the system could provide the users with the ability to enter the location entering the municipality, the city and the address where the order should be delivered, verifying that the municipality and the city coincide.
 
-* RF13: After the user has selected to continue with the purchase of the products, entered the personal data and the delivery type, the system could provide the users with the ability to select the payment method, like PSE or Wompi, verifying that the user has selected a payment gateway.
+* RF14: After the user has selected to continue with the purchase of the products, entered the personal data and the delivery type, the system could provide the users with the ability to select the payment method, like PSE or Wompi, verifying that the user has selected a payment gateway.
 
-* RF14: The system shall show all the recommended products by collecting the information about the most searched and best-selling products.
+* RF15: The system shall show all the recommended products by collecting the information about the most searched and best-selling products.
 
-* RF15: The system shall show all the discounts available for each product as long as the product exist in the catalog.
+* RF16: The system shall show all the discounts available for each product as long as the product exist in the catalog.
 
-* RF16: The system shall show the bestselling products as long as the product exist in the catalog.
+* RF17: The system shall show the bestselling products as long as the product exist in the catalog.
 
-* RF17: The system shall be connected with a database to catalog the information of the inventory, the registered users, and the administrators.
+* RF18: The system shall be connected with a database to catalog the information of the inventory, the registered users, and the administrators.
 
-* RF18: The system shall have a shopping cart where the selected products will be cataloged as long as the product exist in the catalog.
+* RF19: The system shall have a shopping cart where the selected products will be cataloged as long as the product exist in the catalog.
 
-* RF19: The system shall provide the administrators with the ability to see the most wanted products and best sellers	verifying the search of users and products sold.
+* RF20: The system shall provide the administrators with the ability to see the most wanted products and best sellers	verifying the search of users and products sold.
 
-* RF20: The system shall provide the administrators with the ability to add a new product into the system,	as long as it is added with its respective description and the available quantity.
+* RF21: The system shall provide the administrators with the ability to add a new product into the system,	as long as it is added with its respective description and the available quantity.
 
-* RF21: The system shall provide the administrators with the ability to modify an existing product where they can modify the characteristics of the product such as its name, quantities, book cover, price, author, description and the RSBN.
+* RF22: The system shall provide the administrators with the ability to modify an existing product where they can modify the characteristics of the product such as its name, quantities, book cover, price, author, description and the RSBN.
 
-* RF22: The system shall provide the administrators with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number.
+* RF23: The system shall provide the administrators with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number.
 
-* RF23: The system could identify if the account created belongs to someone from the EAFIT community to show the different discounts they have as long as they belong to the EAFIT community.
+* RF24: The system could identify if the account created belongs to someone from the EAFIT community to show the different discounts they have as long as they belong to the EAFIT community.
 
 
 ## 3.3 Usability Requirements
