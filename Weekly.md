@@ -9,7 +9,7 @@ We start the project
 
 | Questions | Answer |
 |-----------|-----------|
-| What are you going to do this week?   |  We carry out the requirements of our system, We saw videos about django    |
+| What are you going to do this week?   |  We carry out the requirements of our system, We saw videos about django|
 | Are there any obstacles in the way?    |  We will meet the product owner,   |
 
 ***
