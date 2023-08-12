@@ -67,30 +67,29 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 # MoSCoW Requirment
 ### M - Must have
 
-* RF1: The system shall provide the user with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than 8 characters and if they selected that belong to the university of EAFIT the mail will be verified.
+* RF1: The system shall provide the users with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than 8 characters and if they selected that belong to the university of EAFIT, it will be verified that it belongs to the EAFIT community .
 
-* RF2: After the user has created an account the system shall provide the user with the ability to log into the system using their email and password, which must match the information with which the user registered.
+* RF2: After the user has created an account the system shall provide the users with the ability to log into the system using their email and password, which must match the information with which the user registered.
 
-* RF3: The system shall provide the user with the ability to search products by their name, category, author, and ISBN verifying that it is well written and that it matches the name, the category, the author, or the ISBN.
+* RF3: The system shall provide the users with the ability to search products by their name, category, author, and ISBN verifying that it is well written and that it matches the name, the category, the author, or the ISBN.
 
-* RF4: The system shall provide the user with the ability to check the availability of products which are in the catalog, as long as the product exist in the catalog.
+* RF4: After the user has selected a product the system shall provide the user with the ability to visualize the information of each product like the name, description, author, publisher, language and price, verifying that the user has selected a product to be able to show all the information about it
 
-* RF5: The system shall provide the users with the ability to select if they like a product or not by means of a button adding it to the products that the user likes, verifying that the button is on or off.
+* RF5: The system shall provide the users with the ability to check the availability of products which are in the catalog, as long as the product exist in the catalog.
 
+* RF6: The system shall provide the users with the ability to select if they like a product or not by means of a button adding it to the products that the u6ser likes, verifying that the button is on or off.
 
-* RF15: The system shall show all the recommended products by collecting the information about the most searched and best-selling products.
+* RF17: The system shall show all the discounts available for each product as long as the product exist in the catalog.
 
-* RF16: The system shall show all the discounts available	for each product as long as the product exist in the catalog.
+* RF19: The system shall be connected with a database to catalog the information of the inventory, the registered users, and the administrators.
 
-* RF17: The system shall show the bestselling products as long as the product exist in the catalog.
+* RF22: The system shall provide the administrators with the ability to add a new product into the system,	as long as it is added with its respective description and the available quantity.
 
-* RF18: The system shall be connected with a database to catalog the information of the inventory, the registered users, and the administrators.
+* RF23: The system shall provide the administrators with the ability to modify an existing product where they can modify the characteristics of the product such as its name, quantities, book cover, price, author, description and the RSBN.
 
-* RF21: The system shall provide the administrator with the ability to add a new product into the system,	as long as it is added with its respective description and the available quantity.
+* RF24: The system shall provide the administrators with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number.
 
-* RF22: The system shall provide the administrator with the ability to modify an existing product where they can modify the characteristics of the product such as its name, quantities, book cover, price, author, description and the RSBN.
-
-* RF23: The system shall provide the administrator with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number.
+* RF25: The system could identify if the account created belongs to someone from the EAFIT community to show the different discounts they have as long as they belong to the EAFIT community.
 
 ### S - Should have 
  
