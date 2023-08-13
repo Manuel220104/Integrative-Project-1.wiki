@@ -6,7 +6,8 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 # Product Vision Board
 
-![ProductVisionBoard](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/5f21c4b0-4f46-4022-9f14-cc19f2ef3503)
+![modelo dominio drawio](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/70b6d814-3b2b-4282-b15f-2da6cbc2c7d6)
+
 
 
 # Sprint Planning
