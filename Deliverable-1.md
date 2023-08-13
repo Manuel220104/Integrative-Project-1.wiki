@@ -78,7 +78,7 @@ Doesn't apply to our project
 
 * RF5: The system shall provide the users with the ability to check the availability of products which are in the catalog, as long as the product exist in the catalog.
 
-* RF6: The system shall provide the users with the ability to select if they like a product or not by means of a button adding it to the products that the u6ser likes, verifying that the button is on or off.
+* RF6: The system shall provide the users with the ability to select if they like a product or not by means of a button adding it to the products that the user likes, verifying that the button is on or off.
 
 * RF7: After the user has selected a product they like, the system should provide the user  with the ability to  visualize, all the product that the users selected that he likes, verifying that the button is on or off.
 
