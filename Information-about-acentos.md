@@ -78,7 +78,7 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 * RF5: The system shall provide the users with the ability to check the availability of products which are in the catalog, as long as the product exist in the catalog.
 
-* RF6: The system shall provide the users with the ability to select if they like a product or not by means of a button adding it to the products that the u6ser likes, verifying that the button is on or off.
+* RF6: The system shall provide the users with the ability to select if they like a product or not by means of a button adding it to the products that the user likes, verifying that the button is on or off.
 
 * RF17: The system shall show all the discounts available for each product as long as the product exist in the catalog.
 
@@ -86,7 +86,7 @@ Accentos is a bookstore located at EAFIT University, whose main function is to s
 
 * RF22: The system shall provide the administrators with the ability to add a new product into the system,	as long as it is added with its respective description and the available quantity.
 
-* RF23: The system shall provide the administrators with the ability to modify an existing product where they can modify the characteristics of the product such as its name, quantities, book cover, price, author, description and the RSBN.
+* RF23: The system shall provide the administrators with the ability to modify an existing product where they can modify the characteristics of the product such as its name, quantities, book cover, price, author, description and the ISBN.
 
 * RF24: The system shall provide the administrators with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number.
 
