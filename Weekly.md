@@ -69,7 +69,7 @@ We start the project
 | Questions | Answer |
 |-----------|-----------|
 | What did you do last week?   | I started the model domain and drafted information for deliverable one. Additionally, I researched information about Django.  |
-| What are you going to do this week?   | I will visit the library, create a project presentation video, and work on the web page prototype    |
+| What are you going to do this week?   | I will visit the library, create a project presentation video, the high-level diagram, and work on the web page prototype    |
 | Are there any obstacles in the way?    | Nothing   |
 
 
@@ -80,7 +80,7 @@ We start the project
 | Questions | Answer |
 |-----------|-----------|
 | What did you do last week?   | I began the model backlog and drafted information for deliverable one. Additionally, I provided information about Docker   |
-| What are you going to do this week?   | I will initiate work on the high-level diagram, establish the foundational code, and outline the database model |
+| What are you going to do this week?   | I will initiate work on establish the foundational code, and outline the database model |
 | Are there any obstacles in the way?    | Nothing   |
 
 
