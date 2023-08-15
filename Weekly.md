@@ -1,10 +1,10 @@
 # Weekly Reports
 Section provides a concise record of each week's discussions, decisions, and action items. It ensures transparency, accountability, and easy reference for team members and stakeholders, fostering effective communication and progress tracking.
 
-## Week 1
+## Week 1 📅
 We start the project
 
-## Week 2
+## Week 2 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
@@ -19,7 +19,7 @@ We start the project
 | What are you going to do this week?   | We make a vision and product vision and investigate about Acentos Library    |
 | Are there any obstacles in the way?    | Nothing   |
 
-## Week 3
+## Week 3 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
@@ -42,7 +42,7 @@ We start the project
 
 
 
-## Week 4
+## Week 4 📅
 **Nicolas Tovar Almanza**
 | Questions | Answer |
 |-----------|-----------|
@@ -63,7 +63,7 @@ We start the project
 
 
 
-## Week 5
+## Week 5 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
@@ -85,7 +85,7 @@ We start the project
 
 
 
-## Week 6
+## Week 6 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
@@ -107,7 +107,7 @@ We start the project
 
 
 
-## Week 7
+## Week 7 📅
 **Nicolas Tovar Almanza**
 | Questions | Answer |
 |-----------|-----------|
@@ -128,29 +128,7 @@ We start the project
 
 
 
-## Week 8
-**Nicolas Tovar Almanza**
-
-| Questions | Answer |
-|-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
-
-
-***
-
-**Manuel Arango Gomez**
-
-| Questions | Answer |
-|-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
-
-
-
-## Week 9
+## Week 8 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
@@ -172,7 +150,7 @@ We start the project
 
 
 
-## Week 10
+## Week 9 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
@@ -194,7 +172,7 @@ We start the project
 
 
 
-## Week 11
+## Week 10 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
@@ -216,7 +194,7 @@ We start the project
 
 
 
-## Week 12
+## Week 11 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
@@ -238,7 +216,7 @@ We start the project
 
 
 
-## Week 13
+## Week 12 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
@@ -260,7 +238,7 @@ We start the project
 
 
 
-## Week 14
+## Week 13 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
@@ -282,7 +260,29 @@ We start the project
 
 
 
-## Week 15
+## Week 14 📅
+**Nicolas Tovar Almanza**
+
+| Questions | Answer |
+|-----------|-----------|
+| What did you do last week?   | Answer 1   |
+| What are you going to do this week?   | Answer 2    |
+| Are there any obstacles in the way?    | Answer 3   |
+
+
+***
+
+**Manuel Arango Gomez**
+
+| Questions | Answer |
+|-----------|-----------|
+| What did you do last week?   | Answer 1   |
+| What are you going to do this week?   | Answer 2    |
+| Are there any obstacles in the way?    | Answer 3   |
+
+
+ 
+## Week 15 📅
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
