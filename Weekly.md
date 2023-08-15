@@ -9,14 +9,14 @@ We start the project
 
 | Questions | Answer |
 |-----------|-----------|
-| What are you going to do this week?   |  We make a vision and product vision and investigate about Acentos Library|
+| What are you going to do this week?   |  We make a vision, product vision and investigate about Acentos Library|
 | Are there any obstacles in the way?    |   Nothing |
 
 ***
 **Manuel Arango Gomez**
 | Questions | Answer |
 |-----------|-----------|
-| What are you going to do this week?   | We make a vision and product vision and investigate about Acentos Library    |
+| What are you going to do this week?   | We make a vision, product vision and investigate about Acentos Library    |
 | Are there any obstacles in the way?    | Nothing   |
 
 ## Week 3 📅
@@ -24,7 +24,7 @@ We start the project
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | We made a vision and product vision and investigate about Acentos Library    |
+| What did you do last week?   | We made a vision, product vision and investigation about Acentos Library    |
 | What are you going to do this week?   | we will list all the requirements that our project must have and have a meet with our product owner and represenant of Acentos library |
 | Are there any obstacles in the way?    | we didn't meet the represenant of Acentos library |
 
@@ -35,7 +35,7 @@ We start the project
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | We made a vision and product vision and investigate about Acentos Library   |
+| What did you do last week?   | We made a vision, product vision and investigation about Acentos Library   |
 | What are you going to do this week?   | We will list all the requirements that our project must have and have a meet with our product owner and represenant of Acentos library |
 | Are there any obstacles in the way?    | we didn't meet the represenant of Acentos library |
 
