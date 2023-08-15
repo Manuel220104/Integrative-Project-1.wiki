@@ -9,25 +9,24 @@ We start the project
 
 | Questions | Answer |
 |-----------|-----------|
-| What are you going to do this week?   |  We carry out the requirements of our system, We saw videos about django|
-| Are there any obstacles in the way?    |  We will meet the product owner,   |
+| What are you going to do this week?   |  We make a vision and product vision and investigate about Acentos Library|
+| Are there any obstacles in the way?    |   Nothing |
 
 ***
 **Manuel Arango Gomez**
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What are you going to do this week?   | We make a vision and product vision and investigate about Acentos Library    |
+| Are there any obstacles in the way?    | Nothing   |
 
 ## Week 3
 **Nicolas Tovar Almanza**
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | We made a vision and product vision and investigate about Acentos Library    |
+| What are you going to do this week?   | we will list all the requirements that our project must have and have a meet with our product owner and represenant of Acentos library |
+| Are there any obstacles in the way?    | we didn't meet the represenant of Acentos library |
 
 
 ***
@@ -36,9 +35,9 @@ We start the project
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | We made a vision and product vision and investigate about Acentos Library   |
+| What are you going to do this week?   | We will list all the requirements that our project must have and have a meet with our product owner and represenant of Acentos library |
+| Are there any obstacles in the way?    | we didn't meet the represenant of Acentos library |
 
 
 
@@ -47,9 +46,9 @@ We start the project
 **Nicolas Tovar Almanza**
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   |  We listed all the requirements that our project must have and had a meet with our product owner |
+| What are you going to do this week?   | I will start the model domain and redact information for deliverable one, besides I will look information about Django  |
+| Are there any obstacles in the way?    | Nothing  |
 
 
 ***
@@ -58,9 +57,9 @@ We start the project
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | We listed all the requirements that our project must have and had a meet with our product owner   |
+| What are you going to do this week?   | I will start the model backlog and redact information for deliverable one, besides I will nformation about Docker|
+| Are there any obstacles in the way? | Nothing  |
 
 
 
@@ -69,9 +68,9 @@ We start the project
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I started the model domain and drafted information for deliverable one. Additionally, I researched information about Django.  |
+| What are you going to do this week?   | I will visit the library, create a project presentation video, and work on the web page prototype    |
+| Are there any obstacles in the way?    | Nothing   |
 
 
 ***
@@ -80,9 +79,9 @@ We start the project
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I began the model backlog and drafted information for deliverable one. Additionally, I provided information about Docker   |
+| What are you going to do this week?   | I will initiate work on the high-level diagram, establish the foundational code, and outline the database model |
+| Are there any obstacles in the way?    | Nothing   |
 
 
 
