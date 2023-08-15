@@ -127,6 +127,7 @@ Acentos is a bookstore located at EAFIT University, whose main function is to se
 
 
 # Domain Model
-![modelo dominio drawio](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/4a4ffc5b-c74c-4a0d-83c4-24f80793b73e)
+![modelo dominio drawio](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/1b080c7f-d4a0-4f4c-a760-156ba41d4b14)
+
 
 
