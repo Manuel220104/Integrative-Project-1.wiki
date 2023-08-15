@@ -164,9 +164,9 @@ Doesn't apply to our project
 * DC3: The system branding and visual design shall follow consistent design guidelines across all pages and elements, while maintaining a cohesive, professional appearance.
 
 # 4. Video
+> * INTRODUCTORY VIDEO ABOUT YOUR PROJECT https://www.youtube.com/watch?v=C_35y6PD3-k&ab_channel=nicolastovar
 
-> https://www.youtube.com/watch?v=C_35y6PD3-k&ab_channel=nicolastovar
 
 # 5. Project management
 
-> https://github.com/users/Manuel220104/projects/4
+> * OUR BACKLOG https://github.com/users/Manuel220104/projects/4
