@@ -2,27 +2,27 @@
 
 ## 1.1 Purpose 
 
-The EAFIT university has a wonderful Library available to the community called Accentos, whose main function is to sell books and other materials with good discounts for the Eafitense community, but the Library does not have a system or application on the web or mobile , that allows interested users to consult the catalog of books and products that are available, much less can be purchased online and receive it once purchased in preferred address. To solve this problem, we seek to develop a web application which allows registered or anonymous users to check the availability of books or other products from the Accentos Bookstore, it will also provide the possibility of purchasing products online through different means.
+The EAFIT university has a wonderful Library available to the community called Acentos, whose main function is to sell books and other materials with good discounts for the Eafitense community, but the Library does not have a system or application on the web or mobile , that allows interested users to consult the catalog of books and products that are available, much less can be purchased online and receive it once purchased in preferred address. To solve this problem, we seek to develop a web application which allows registered or anonymous users to check the availability of books or other products from the Acentos Bookstore, it will also provide the possibility of purchasing products online through different means.
 
 ## 1.2 Scope
 
-AccentosPage is a web application for the clients of the Accentos bookstore and all the people who are interested in a book, this system will allow users to view and consult about the catalog of the bookstore, it will also allow the purchase of books online, where the user can select the form of delivery, if it is in the physical store or receive preferred address. Our system will help customers save time and effort when they are looking for or buying a book, as well as attract new customers.
+AcentosPage is a web application for the clients of the Acentos bookstore and all the people who are interested in a book, this system will allow users to view and consult about the catalog of the bookstore, it will also allow the purchase of books online, where the user can select the form of delivery, if it is in the physical store or receive preferred address. Our system will help customers save time and effort when they are looking for or buying a book, as well as attract new customers.
 The web application will also enable the user to view the description, author, publisher, language and price of each book. In addition to this, the user will have the option of adding the products for which he is interested to a shopping cart, to later enter it, see the books that he selected and decide if he wishes to continue with the purchase. It is important to mention that the accents bookstore not only sells books but this will be the first objective for development.
 
 ## 1.3 Product Overview 
 ### 1.3.1 Product perspective
 
-The product perspective of the "AccentosPage" web application revolves around its function as an expanded digital representation of the Accentos bookstore. This application serves as a virtual platform, offering users the opportunity to interact with the array of offerings available at the bookstore. Functioning autonomously from the existing inventory management software, its focus is on facilitating users' seamless exploration and engagement with the diverse range of products present within the physical store.
+The product perspective of the "AcentosPage" web application revolves around its function as an expanded digital representation of the Acentos bookstore. This application serves as a virtual platform, offering users the opportunity to interact with the array of offerings available at the bookstore. Functioning autonomously from the existing inventory management software, its focus is on facilitating users' seamless exploration and engagement with the diverse range of products present within the physical store.
 
 Users, including those who choose to register within the system, can engage with the application in a manner reminiscent of navigating a traditional online bookstore. Upon entering the application, users encounter an intuitive interface designed to enable easy browsing through various book categories. These categories span a wide spectrum, encompassing subjects like music, art, technology, physics, mathematics, history, and more.
 
 ### 1.3.2 Product functions
 
-The "AccentosPage" web application serves roles by catering to the needs of both customers and administrators
+The "AcentosPage" web application serves roles by catering to the needs of both customers and administrators
 
 **Functions for Customers:**
 - Account Creation and Management: Customers can create personal accounts on the platform, enabling them to save preferences.
-- Intuitive Catalog Exploration: Customers can seamlessly explore the extensive catalog of the Accentos bookstore.
+- Intuitive Catalog Exploration: Customers can seamlessly explore the extensive catalog of the Acentos bookstore.
 - Advanced Search Options: Customers can search for specific books using filters like title, author, category, etc.
 - Comprehensive Book Details: Users can access detailed information about each book, including descriptions, authors, publishers, languages, and prices.
 - Personalized Recommendations: The application offers book recommendations based on customers reading preferences and previous purchases.
@@ -37,11 +37,11 @@ The "AccentosPage" web application serves roles by catering to the needs of both
 
 ### 1.3.3 User characteristics
 
-The users of the "AccentosPage" web application encompass a diverse range of individuals. They include students, professors, university staff, and anyone know Acentos library. Additionally, the application targets individuals who are book enthusiasts and have an interest in diverse topics such as music, art, technology, physics, mathematics, history, and more. The user base is not restricted by age, as people of all ages who enjoy reading are welcome. The application caters to who seek convenient access to a wide array of reading materials and other product that contain the library.
+The users of the "AcentosPage" web application encompass a diverse range of individuals. They include students, professors, university staff, and anyone know Acentos library. Additionally, the application targets individuals who are book enthusiasts and have an interest in diverse topics such as music, art, technology, physics, mathematics, history, and more. The user base is not restricted by age, as people of all ages who enjoy reading are welcome. The application caters to who seek convenient access to a wide array of reading materials and other product that contain the library.
 
 ### 1.3.4 Limitations
 
-The "AccentosPage" web application is designed with certain limitations in mind. One limitation involves the integration with the existing inventory management software used by the bookstore. While the application aims to provide users with real-time catalog information, it cannot directly sync with the current inventory system, thus requiring manual updates. Additionally, add payment methods might not be fully supported due to technical constraints or legal considerations. The scope of the project prioritizes the user experience of browsing and exploring the current catalog, potentially leading to some features, like advanced payment options, being addressed in future iterations.
+The "AcentosPage" web application is designed with certain limitations in mind. One limitation involves the integration with the existing inventory management software used by the bookstore. While the application aims to provide users with real-time catalog information, it cannot directly sync with the current inventory system, thus requiring manual updates. Additionally, add payment methods might not be fully supported due to technical constraints or legal considerations. The scope of the project prioritizes the user experience of browsing and exploring the current catalog, potentially leading to some features, like advanced payment options, being addressed in future iterations.
 
 ## 1.4 Definitions  
 - LIBRARY: a building, room, or organization that has a collection of books, documents, music, and sometimes things such as tools or artwork, for people to borrow, usually without paymen
