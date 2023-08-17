@@ -132,3 +132,6 @@ Acentos is a bookstore located at EAFIT University, whose main function is to se
 # Entity Relationship Diagram
 ![Entity Relationship Diagram drawio](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/54f10ec1-185f-46d5-8beb-e6c0e56ce77a)
 
+# High Level Model
+
+![Imagen de WhatsApp 2023-08-17 a las 09 14 19](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/b42abf48-9b32-407e-a500-72ede8213ff5)
