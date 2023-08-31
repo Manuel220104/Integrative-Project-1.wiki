@@ -118,6 +118,8 @@ Doesn't apply to our project
 
 * RF25: The system could identify if the account created belongs to someone from the EAFIT community to show the different discounts they have as long as they belong to the EAFIT community.
 
+* RF26: The system shall provide the userwith the ability to visualize new products and promotions, through a carousel in which you could move through it, as long as the user is in the home page in the news and promotions section.
+
 
 ## 3.3 Usability Requirements
 
