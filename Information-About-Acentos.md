@@ -142,3 +142,11 @@ Acentos is a bookstore located at EAFIT University, whose main function is to se
 # High Level Model
 
 ![Imagen de WhatsApp 2023-08-17 a las 09 14 19](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/b42abf48-9b32-407e-a500-72ede8213ff5)
+
+
+# Deployment Diagram
+
+# Component Diagram
+
+# Data Model
+![Data model](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/fad8bd60-82f7-4f7d-a185-4be8cf422ad5)
