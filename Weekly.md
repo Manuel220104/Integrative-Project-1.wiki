@@ -62,7 +62,27 @@ We start the project
 | Are there any obstacles in the way? | Nothing  |
 
 
-#  Sprint 1 retrospective
+#  Sprint 1️⃣ retrospective 
+
+## 1. Establish the objective of the meeting 
+The objective of this meeting is to find out what were the mistakes that were made in this first sprint and how we can improve this to be able to apply it in our next sprint.
+
+## 2. Collect team feedback
+
+### What went well in the last sprint?
+* The requirements that had been proposed were met
+* A very good investigation was carried out about the problem that must be solved
+* A very good teamwork was done
+
+### What went wrong?
+* We had problems connecting django with react which delayed us
+
+### What did we learn?
+* That we should distribute work times in a better way
+* We must define what are the degrees of difficulty of the requirements in order to choose what our priorities would be.
+
+### What should we do differently next time?
+* We must have better communication when selecting the requirements that each one must solve
 
 
 ## Week 5 📅
