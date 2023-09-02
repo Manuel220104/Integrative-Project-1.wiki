@@ -62,6 +62,8 @@ We start the project
 | Are there any obstacles in the way? | Nothing  |
 
 
+#  Sprint 1 retrospective
+
 
 ## Week 5 📅
 **Nicolas Tovar Almanza**
