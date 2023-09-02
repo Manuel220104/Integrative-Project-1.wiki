@@ -2,19 +2,19 @@
 
 ## 1.1 Purpose 
 
-The EAFIT university has a wonderful Library available to the community called Acentos, whose main function is to sell books and other materials with good discounts for the Eafitense community, but the Library does not have a system or application on the web or mobile , that allows interested users to consult the catalog of books and products that are available, much less can be purchased online and receive it once purchased in preferred address. To solve this problem, we seek to develop a web application which allows registered or anonymous users to check the availability of books or other products from the Acentos Bookstore, it will also provide the possibility of purchasing products online through different means.
+The EAFIT university has a wonderful Library available to the community called Acentos, whose main function is to sell books and other materials with good discounts for the Eafitense community, . Still, the library does not have a system or application on the web or mobile, that allows interested users to consult the catalog of books and products that are available, much less can be purchased online and receive it once purchased in preferred address. To solve this problem, we seek to develop a web application that allows registered or anonymous users to check the availability of books or other products from the Acentos Bookstore, and it will also provide the possibility of purchasing products online through different means.
 
 ## 1.2 Scope
 
-AcentosPage is a web application for the clients of the Acentos bookstore and all the people who are interested in a book, this system will allow users to view and consult about the catalog of the bookstore, it will also allow the purchase of books online, where the user can select the form of delivery, if it is in the physical store or receive preferred address. Our system will help customers save time and effort when they are looking for or buying a book, as well as attract new customers.
-The web application will also enable the user to view the description, author, publisher, language and price of each book. In addition to this, the user will have the option of adding the products for which he is interested to a shopping cart, to later enter it, see the books that he selected and decide if he wishes to continue with the purchase. It is important to mention that the accents bookstore not only sells books but this will be the first objective for development.
+AcentosPage is a web application for the clients of the Acentos bookstore and all the people who are interested in a book. This system will enable users to view and consult about the catalog of the bookstore, it will also allow the purchase of books online, where the user can select the form of delivery, if it is in the physical store or receive preferred address. Our system will help customers save time and effort when they are looking for or buying a book, as well as attract new customers.
+The web application will also enable the user to view the description, author, publisher, language and price of each book. In addition to this, the user will have the option of adding the products for which he is interested to a shopping cart, to later enter it, see the books that he selected and decide if he wishes to continue with the purchase. It is essential to mention that the accents bookstore not only sells books but this will be the first objective for development.
 
 ## 1.3 Product Overview 
 ### 1.3.1 Product perspective
 
 The product perspective of the "AcentosPage" web application revolves around its function as an expanded digital representation of the Acentos bookstore. This application serves as a virtual platform, offering users the opportunity to interact with the array of offerings available at the bookstore. Functioning autonomously from the existing inventory management software, its focus is on facilitating users' seamless exploration and engagement with the diverse range of products present within the physical store.
 
-Users, including those who choose to register within the system, can engage with the application in a manner reminiscent of navigating a traditional online bookstore. Upon entering the application, users encounter an intuitive interface designed to enable easy browsing through various book categories. These categories span a wide spectrum, encompassing subjects like music, art, technology, physics, mathematics, history, and more.
+Users, including those who choose to register within the system, can engage with the application in a manner reminiscent of navigating a traditional online bookstore. Upon entering the application, users encounter an intuitive interface designed to enable easy browsing through various book categories. These categories span a broad spectrum, encompassing subjects like music, art, technology, physics, mathematics, history, and more.
 
 ### 1.3.2 Product functions
 
@@ -44,7 +44,7 @@ The users of the "AcentosPage" web application encompass a diverse range of indi
 The "AcentosPage" web application is designed with certain limitations in mind. One limitation involves the integration with the existing inventory management software used by the bookstore. While the application aims to provide users with real-time catalog information, it cannot directly sync with the current inventory system, thus requiring manual updates. Additionally, add payment methods might not be fully supported due to technical constraints or legal considerations. The scope of the project prioritizes the user experience of browsing and exploring the current catalog, potentially leading to some features, like advanced payment options, being addressed in future iterations.
 
 ## 1.4 Definitions  
-- LIBRARY: a building, room, or organization that has a collection of books, documents, music, and sometimes things such as tools or artwork, for people to borrow, usually without paymen
+- LIBRARY: a building, room, or organization that has a collection of books, documents, music, and sometimes things such as tools or artwork, for people to borrow, usually without payment
 - BOOK: a written text that can be published in printed or electronic form
 - CATALOGUE: a book with a list of all the goods that you can buy from a shop
 - WEB PAGE: a page of information on the internet about a particular subject, that forms (a part of) a website
@@ -68,7 +68,7 @@ Doesn't apply to our project
 
 ## 3.2 functions
 
-* RF1: The system shall provide the users with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than 8 characters and if they selected that belong to the university of EAFIT, it will be verified that it belongs to the EAFIT community .
+* RF1: The system shall provide the users with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than eight characters and if they selected that belong to the university of EAFIT, it will be verified that it belongs to the EAFIT community .
 
 * RF2: After the user has created an account the system shall provide the users with the ability to log into the system using their email and password, which must match the information with which the user registered.
 
