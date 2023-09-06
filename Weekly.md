@@ -67,7 +67,7 @@ We start the project
 ## 1. Establish the objective of the meeting 
 The objective of this meeting is to find out what were the mistakes that were made in this first sprint and how we can improve this to be able to apply it in our next sprint.
 
-### 2. Collect team feedback
+## 2. Collect team feedback
 
 ### What went well in the last sprint?
 * The requirements that had been proposed were met
