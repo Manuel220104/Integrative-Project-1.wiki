@@ -340,6 +340,27 @@ The objective of this meeting is to find out what were the mistakes that were ma
 | Are there any obstacles in the way?    | Answer 3   |
 
 
+## Week 16 📅
+**Nicolas Tovar Almanza**
+
+| Questions | Answer |
+|-----------|-----------|
+| What did you do last week?   | Answer 1   |
+| What are you going to do this week?   | Answer 2    |
+| Are there any obstacles in the way?    | Answer 3   |
+
+
+***
+
+**Manuel Arango Gomez**
+
+| Questions | Answer |
+|-----------|-----------|
+| What did you do last week?   | Answer 1   |
+| What are you going to do this week?   | Answer 2    |
+| Are there any obstacles in the way?    | Answer 3   |
+
+
 # Sprint 4️⃣ retrospective
 
 # Sprint Retrospective
