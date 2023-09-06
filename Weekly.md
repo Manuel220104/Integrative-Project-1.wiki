@@ -101,7 +101,7 @@ The objective of this meeting is to find out what were the mistakes that were ma
 | Questions | Answer |
 |-----------|-----------|
 | What did you do last week?   | I began the model backlog and drafted information for deliverable one. Additionally, I provided information about Docker   |
-| What are you going to do this week?   | I will initiate work on establish the foundational code, and outline the database model |
+| What are you going to do this week?   | I will initiate work on establish the base code, and outline the database model |
 | Are there any obstacles in the way?    | Nothing   |
 
 
@@ -110,9 +110,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I did a high-level diagram, video and the prototype |
+| What are you going to do this week?   | I'll be diving into React and exploring CSS preprocessors like Tailwind and Bootstrap |
+| Are there any obstacles in the way?    | Nothing |
 
 ***
 
@@ -120,9 +120,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I did a base code and database model|
+| What are you going to do this week?   | I'll connect django and React Framework   |
+| Are there any obstacles in the way?    | Nothing |
 
 
 
@@ -130,9 +130,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 **Nicolas Tovar Almanza**
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I learned about React and CSS preprocessors|
+| What are you going to do this week?   | I will implement code in React for do the navigation bar and footer, both responsive |
+| Are there any obstacles in the way?   | Nothing |
 
 
 ***
@@ -141,9 +141,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   |  I connect django and react framework  |
+| What are you going to do this week?   | I will implement code in React for do the about us, also configure the backend and frontend server ports |
+| Are there any obstacles in the way?    | Nothing |
 
 
 
@@ -152,9 +152,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I did the navigation bar and footer   |
+| What are you going to do this week?   | I will use both the POST and GET methods to facilitate communication between the frontend and backend for managing products, and show the products in the products page|
+| Are there any obstacles in the way?    | Nothing  |
 
 
 ***
@@ -163,9 +163,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   |I have completed the footer and configured the server ports.  |
+| What are you going to do this week?   | I will complete the carousel for the main page and gather information on how to deploy our website on a server with Ubuntu.    |
+| Are there any obstacles in the way?    | Nothing  |
 
 # Sprint retrospective 2️⃣  
 
