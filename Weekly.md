@@ -1,4 +1,4 @@
-# Weekly Reports
+# Weekly Reports Sprint 1
 Section provides a concise record of each week's discussions, decisions, and action items. It ensures transparency, accountability, and easy reference for team members and stakeholders, fostering effective communication and progress tracking.
 
 ## Week 1 📅
@@ -84,6 +84,7 @@ The objective of this meeting is to find out what were the mistakes that were ma
 ### What should we do differently next time?
 * We must have better communication when selecting the requirements that each one must solve
 
+# Weekly Reports Sprint 2
 
 ## Week 5 📅
 **Nicolas Tovar Almanza**
@@ -170,7 +171,14 @@ The objective of this meeting is to find out what were the mistakes that were ma
 | What are you going to do this week?   | Answer 2    |
 | Are there any obstacles in the way?    | Answer 3   |
 
+# Sprint 2️⃣ retrospective 
 
+## 1. Establish the objective of the meeting 
+## 2. Collect team feedback
+### What went well in the last sprint?
+### What went wrong?
+### What did we learn?
+### What should we do differently next time?
 
 ## Week 9 📅
 **Nicolas Tovar Almanza**
@@ -258,7 +266,14 @@ The objective of this meeting is to find out what were the mistakes that were ma
 | What are you going to do this week?   | Answer 2    |
 | Are there any obstacles in the way?    | Answer 3   |
 
+# Sprint 3️⃣ retrospective 
 
+## 1. Establish the objective of the meeting 
+## 2. Collect team feedback
+### What went well in the last sprint?
+### What went wrong?
+### What did we learn?
+### What should we do differently next time?
 
 ## Week 13 📅
 **Nicolas Tovar Almanza**
@@ -325,6 +340,7 @@ The objective of this meeting is to find out what were the mistakes that were ma
 | Are there any obstacles in the way?    | Answer 3   |
 
 
+# Sprint 4️⃣ retrospective
 
 # Sprint Retrospective
 
