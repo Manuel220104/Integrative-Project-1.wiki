@@ -1,4 +1,4 @@
-# Weekly 📅 Reports Sprint 1
+# Weekly Reports Sprint 1 📅
 Section provides a concise record of each week's discussions, decisions, and action items. It ensures transparency, accountability, and easy reference for team members and stakeholders, fostering effective communication and progress tracking.
 
 ## Week 1 
@@ -62,7 +62,7 @@ We start the project
 | Are there any obstacles in the way? | Nothing  |
 
 
-# Sprint 1️⃣ retrospective 
+# Sprint retrospective 1️⃣ 
 
 ## 1. Establish the objective of the meeting 
 The objective of this meeting is to find out what were the mistakes that were made in this first sprint and how we can improve this to be able to apply it in our next sprint.
@@ -84,7 +84,7 @@ The objective of this meeting is to find out what were the mistakes that were ma
 ### What should we do differently next time?
 * We must have better communication when selecting the requirements that each one must solve
 
-# Weekly 📅 Reports Sprint 2
+# Weekly Reports Sprint 2 📅
 
 ## Week 5 
 **Nicolas Tovar Almanza**
@@ -171,7 +171,7 @@ The objective of this meeting is to find out what were the mistakes that were ma
 | What are you going to do this week?   | Answer 2    |
 | Are there any obstacles in the way?    | Answer 3   |
 
-# Sprint 2️⃣ retrospective 
+# Sprint retrospective 2️⃣  
 
 ## 1. Establish the objective of the meeting 
 ## 2. Collect team feedback
@@ -180,7 +180,7 @@ The objective of this meeting is to find out what were the mistakes that were ma
 ### What did we learn?
 ### What should we do differently next time?
 
-# Weekly 📅 Reports Sprint 3
+# Weekly Reports Sprint 3 📅
 
 ## Week 9
 **Nicolas Tovar Almanza**
@@ -268,7 +268,7 @@ The objective of this meeting is to find out what were the mistakes that were ma
 | What are you going to do this week?   | Answer 2    |
 | Are there any obstacles in the way?    | Answer 3   |
 
-# Sprint 3️⃣ retrospective 
+# Sprint retrospective 3️⃣  
 
 ## 1. Establish the objective of the meeting 
 ## 2. Collect team feedback
@@ -277,7 +277,7 @@ The objective of this meeting is to find out what were the mistakes that were ma
 ### What did we learn?
 ### What should we do differently next time?
 
-# Weekly 📅 Reports Sprint 4
+# Weekly Reports Sprint 4 📅
 
 ## Week 13 
 **Nicolas Tovar Almanza**
@@ -365,7 +365,7 @@ The objective of this meeting is to find out what were the mistakes that were ma
 | Are there any obstacles in the way?    | Answer 3   |
 
 
-# Sprint 4️⃣ retrospective
+# Sprint retrospective 4️⃣
 
 # Sprint Retrospective
 
