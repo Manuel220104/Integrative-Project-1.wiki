@@ -40,8 +40,6 @@ We start the project
 | Are there any obstacles in the way?    | we didn't meet the represenant of Acentos library |
 
 
-
-
 ## Week 4 
 **Nicolas Tovar Almanza**
 | Questions | Answer |
@@ -75,14 +73,14 @@ The objective of this meeting is to find out what were the mistakes that were ma
 * A very good teamwork was done
 
 ### What went wrong?
-* We had problems connecting django with react which delayed us
+* We didn't take into account the viewers in our sprint review, knowing that they are the customers of our application
 
 ### What did we learn?
-* That we should distribute work times in a better way
+* That we should distribute work times in a better way.
 * We must define what are the degrees of difficulty of the requirements in order to choose what our priorities would be.
 
 ### What should we do differently next time?
-* We must have better communication when selecting the requirements that each one must solve
+* We must have better communication when selecting the requirements that each one must solve.
 
 # Weekly Reports Sprint 2 📅
 
@@ -107,7 +105,6 @@ The objective of this meeting is to find out what were the mistakes that were ma
 | Are there any obstacles in the way?    | Nothing   |
 
 
-
 ## Week 6 
 **Nicolas Tovar Almanza**
 
@@ -116,7 +113,6 @@ The objective of this meeting is to find out what were the mistakes that were ma
 | What did you do last week?   | Answer 1   |
 | What are you going to do this week?   | Answer 2    |
 | Are there any obstacles in the way?    | Answer 3   |
-
 
 ***
 
