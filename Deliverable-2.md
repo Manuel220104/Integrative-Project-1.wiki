@@ -6,7 +6,8 @@
 
 
 ## 1.3. Data Model
-![Data model](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/94f26cb0-d0b6-4216-bb87-ec041c436091)
+![Data model](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/a6f223bd-2390-4dda-ac77-e793b02689cf)
+
 
 # 2. Mockups
 ![Imagen de WhatsApp 2023-09-02 a las 11 55 35](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/a0bfc65e-ddea-4c3d-864b-a1f201218cf9)
