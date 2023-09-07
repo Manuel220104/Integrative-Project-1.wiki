@@ -1,9 +1,11 @@
 # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
+![Deployment model drawio](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/c8985cce-0a12-4819-9c12-6fcd0d0dc402)
+
 
 ## 1.2. Component Diagram
-
+![Components model drawio](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/52a17e69-e456-4315-9753-d0e03b431e68)
 
 ## 1.3. Data Model
 ![Data model](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/a6f223bd-2390-4dda-ac77-e793b02689cf)
