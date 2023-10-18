@@ -9,6 +9,7 @@
 ![Data model](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/de101cf3-f968-48f8-8977-73168adc33b5)
 
 # 2. Corporate Image
+![LETRA  ACENTOS](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/9df5932f-024e-4d4a-a4ed-0d9ef02c7c47)
 
 # 3. Repository
 
