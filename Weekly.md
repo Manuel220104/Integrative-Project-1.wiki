@@ -201,9 +201,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | We had the delivery and the backend and the frontend are already related  |
+| What are you going to do this week?   |  I will do the crud design to bring all the products  |
+| Are there any obstacles in the way?    | Nothing   |
 
 
 ***
@@ -212,9 +212,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | We had the delivery and the project is now online for anyone  |
+| What are you going to do this week?   | I will look for information on how to log in with Outlook    |
+| Are there any obstacles in the way?    | Nothing |
 
 
 
@@ -223,9 +223,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I did the CRUD design  |
+| What are you going to do this week?   | I am going to start creating the necessary APIs to edit a product   |
+| Are there any obstacles in the way?    | Nothing  |
 
 
 ***
@@ -234,9 +234,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | Find information on how to do a login |
+| What are you going to do this week?   | I start whit the login   |
+| Are there any obstacles in the way?    | Nothing  |
 
 
 
@@ -245,9 +245,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I create the apis neccesary  |
+| What are you going to do this week?   | I will edit first book,then the others types of product|
+| Are there any obstacles in the way?    | Nothing  |
 
 
 ***
@@ -256,9 +256,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I started to code the login   |
+| What are you going to do this week?   | I changed the login method because it couldn't be done through Outlook due to a lack of permissions.   |
+| Are there any obstacles in the way?    | I can not register our app in outlook|
 
 
 
@@ -267,9 +267,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I finished to edit all types of products |
+| What are you going to do this week?   | I will make some details for the verify the forms, and the method delete   |
+| Are there any obstacles in the way?    | Nothing  |
 
 
 ***
@@ -278,9 +278,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | Change the way to do the login   |
+| What are you going to do this week?   | I managed to log in with django and verify admin and clients    |
+| Are there any obstacles in the way?    | Nothing  |
 
 # Sprint retrospective 3️⃣  
 
