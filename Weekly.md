@@ -285,11 +285,29 @@ The objective of this meeting is to find out what were the mistakes that were ma
 # Sprint retrospective 3️⃣  
 
 ## 1. Establish the objective of the meeting 
+The objective of this meeting is to find out what were the mistakes that were made in this Second sprint and how we can improve this to be able to apply it in our next sprint.
+
 ## 2. Collect team feedback
+
 ### What went well in the last sprint?
+*The proposed requirements were met
+*Requirements that had been proposed for the third installment were advanced
+*A very good research was carried out on designs for our application
+*The application was implemented to be responsive
+*Very good teamwork was done
+
 ### What went wrong?
+* Improve the presentation of our project
+* The managment of the time
+
 ### What did we learn?
+
+* We must specify the tasks that each requirement has
+* We learned that when we are working with a user information is important the security
+
 ### What should we do differently next time?
+* We must improve communication when working on the project at the same time
+* Try to work at the same time
 
 # Weekly Reports Sprint 4 📅
 
