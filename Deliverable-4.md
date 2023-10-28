@@ -31,3 +31,32 @@
 | RF25 | The system could identify if the account created belongs to someone from the EAFIT community to show the different discounts they have as long as they belong to the EAFIT community. | Yes |
 | RF26 | The system shall provide the userwith the ability to visualize new products and promotions, through a carousel in which you could move through it, as long as the user is in the home page in the news and promotions section. | Yes |
 
+# 2. Poster
+Make an infographic (in 1 page) of the Product/Service, which should contain the following parts:
+1. Product Name
+2. Authors + University
+3. Problem it solves
+4. Description of the product
+5. Innovation, Differentiators, Product Benefits
+
+
+# 3. System design
+
+## 3.1. Data Model
+![Data model](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/fdf3eed3-bcd6-4e11-a626-f34eaf93ce04)
+
+
+
+## 3.2. Implementation View
+![Components model drawio](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/04b0a717-987d-4581-984c-846922574bf2)
+
+
+
+## 3.3. Deployment View
+![Deployment model drawio](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/c42a4bc8-db43-4766-9a2a-86c6afa6b153)
+
+
+
+# 4. Usability analysis
+[Perform a usability analysis of the solution. Capture information of users interacting with the solution
+and fill in the following table.
