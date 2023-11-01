@@ -29,11 +29,13 @@
 | RF23 | The system shall provide the administrators with the ability to modify an existing product where they can modify the characteristics of the product such as its name, quantities, book cover, price, author, description and the ISBN. | Yes |
 | RF24 | The system shall provide the administrators with the ability to add a new administrator into the system as long as it is added with the assigned username, password, and the type of document and document number. | Yes |
 | RF25 | The system could identify if the account created belongs to someone from the EAFIT community to show the different discounts they have as long as they belong to the EAFIT community. | No |
-| RF26 | The system shall provide the userwith the ability to visualize new products and promotions, through a carousel in which you could move through it, as long as the user is in the home page in the news and promotions section. | Yes |
+| RF26 | The system shall provide the user with the ability to visualize new products and promotions, through a carousel in which you could move through it, as long as the user is in the home page in the news and promotions section. | Yes |
 | RF27 | The system should provide the user with the ability to visualize all his personal information in a section called my account. | Yes |
 | RF28 | The system shall provide the administrators with the ability to delete an existing product into the system as long as the user exists within the database. | Yes |
-| RF29 | The system shall provide the administrators with the ability to add or delete a category and a subcategory into the system as long as the category or subcategory is not in the system | Yes |
+| RF29 | The system shall provide the administrators with the ability to add or delete a category and a subcategory into the system as long as the category or subcategory is not in the system. | Yes |
+| RF30 | The system shall have a section, where it will redirect users to the WhatsApp of the Acentos library as long as the user the user decides to contact the library | Yes |
 
+have a section, where it will redirect users to the WhatsApp of the accents library
 
 
 # 2. Poster
