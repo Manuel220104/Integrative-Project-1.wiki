@@ -55,8 +55,7 @@ Make an infographic (in 1 page) of the Product/Service, which should contain the
 
 
 ## 3.2. Implementation View
-![Components model drawio](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/8c03aeef-cf98-479c-896c-78fd5956dd4e)
-
+![Components model drawio](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/aa1f4c6e-b89a-4b0e-869b-7c299b6fb5ba)
 
 
 
