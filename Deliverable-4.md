@@ -67,3 +67,8 @@ Make an infographic (in 1 page) of the Product/Service, which should contain the
 # 4. Usability analysis
 [Perform a usability analysis of the solution. Capture information of users interacting with the solution
 and fill in the following table.
+
+
+| Comment / Observation| Possible improvement action  | Improvement implementation (Yes/No) |
+|-----------|-----------|-----------|
+| RF1 | The system shall provide the users with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than eight characters and if they selected that belong to the university of EAFIT, it will be verified that it belongs to the EAFIT community . | Yes |
