@@ -39,7 +39,7 @@ have a section, where it will redirect users to the WhatsApp of the accents libr
 
 
 # 2. Poster
-![Infografia imagen](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/add5c685-ffb4-44e1-9289-86b86b2158cb)
+![Infografia](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/656ec6bd-d032-4914-a50c-0ba632c531c6)
 
 
 
