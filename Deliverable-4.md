@@ -39,12 +39,8 @@ have a section, where it will redirect users to the WhatsApp of the accents libr
 
 
 # 2. Poster
-Make an infographic (in 1 page) of the Product/Service, which should contain the following parts:
-1. Product Name
-2. Authors + University
-3. Problem it solves
-4. Description of the product
-5. Innovation, Differentiators, Product Benefits
+![Infografia imagen](https://github.com/Manuel220104/Integrative-Project-1/assets/140736786/add5c685-ffb4-44e1-9289-86b86b2158cb)
+
 
 
 # 3. System design
