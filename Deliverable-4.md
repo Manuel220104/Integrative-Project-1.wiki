@@ -61,7 +61,7 @@ have a section, where it will redirect users to the WhatsApp of the accents libr
 
 
 # 4. Usability analysis
-[Perform a usability analysis of the solution. Capture information of users interacting with the solution
+Perform a usability analysis of the solution. Capture information of users interacting with the solution
 and fill in the following table.
 
 
