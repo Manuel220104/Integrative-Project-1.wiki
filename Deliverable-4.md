@@ -70,5 +70,4 @@ and fill in the following table.
 | Increase the size of the news panel on mobile | We can enlarge the height to enhance the visibility of the image, being cautious to avoid distortion and maintain an aesthetic presentation | Yes |
 | Complete the "I Love It" page for users |  This function is currently in the implementation phase; users will be able to view products they have marked as favorites | Yes |
 | Slow down the news transition speed|  We can extend the transition time between news items to allow users to better visualize them | Yes |
-
 | Hide non-functional buttons |  It's true that some buttons, like the shopping cart, are non-functional. We can either remove or temporarily disable these buttons to improve the user experience | Yes |
