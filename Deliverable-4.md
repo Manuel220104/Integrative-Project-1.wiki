@@ -67,4 +67,5 @@ and fill in the following table.
 
 | Comment / Observation| Possible improvement action  | Improvement implementation (Yes/No) |
 |-----------|-----------|-----------|
-| RF1 | The system shall provide the users with the ability to create an Acentos account entering the name, surname, email, and password, you can also select if you belong to the EAFIT university, verifying that the email does exist, the password must have more than eight characters and if they selected that belong to the university of EAFIT, it will be verified that it belongs to the EAFIT community . | Yes |
+| Aumentar el tamano del panel de noticias en movil |  podemos agrandar el height para que la imagen se mas visible, no demasiado ya que la imagen puede llegar a deformarse y a verse rara | Yes |
+| Aumentar el tamano del panel de noticias en movil |  podemos agrandar el height para que la imagen se mas visible, no demasiado ya que la imagen puede llegar a deformarse y a verse rara | Yes |
