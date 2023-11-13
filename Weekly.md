@@ -316,9 +316,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | We made the review and prepare for the pitch |
+| What are you going to do this week?   | I'm going to start working with the categories and the subcategories of the products |
+| Are there any obstacles in the way?    | Nothing |
 
 
 ***
@@ -327,10 +327,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
-
+| What did you do last week?   | I did the style of the likes and practice for the review|
+| What are you going to do this week?   | I'm going to start with the idea of the likes  |
+| Are there any obstacles in the way?    | Nothing  |
 
 
 ## Week 14
@@ -338,9 +337,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I was working in the parte of the categories an the subcategories |
+| What are you going to do this week?   | I'm going to finish the part of the create, update and delete a category or subcategory  |
+| Are there any obstacles in the way?    | Nothing  |
 
 
 ***
@@ -349,9 +348,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I finish the idea of the management of the likes |
+| What are you going to do this week?   | I'm going to end the front part of the likes, and save the likes for each user  |
+| Are there any obstacles in the way?    | Nothing |
 
 
  
@@ -360,9 +359,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I finish the idea of create and update |
+| What are you going to do this week?   | I'm going to fix some errors that happened when I create a product     |
+| Are there any obstacles in the way?    | Nothing |
 
 
 ***
@@ -371,9 +370,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I finish the idea of the front part of the likes |
+| What are you going to do this week?   | I I'm going to fix some errors with the likes   |
+| Are there any obstacles in the way?    | Nothing  |
 
 
 ## Week 16
@@ -381,10 +380,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
-
+| What did you do last week?   | I fix the errors when I create a product   |
+| What are you going to do this week?   | I'm going to focus in the front  |
+| Are there any obstacles in the way?    | Nothing   |
 
 ***
 
@@ -392,9 +390,9 @@ The objective of this meeting is to find out what were the mistakes that were ma
 
 | Questions | Answer |
 |-----------|-----------|
-| What did you do last week?   | Answer 1   |
-| What are you going to do this week?   | Answer 2    |
-| Are there any obstacles in the way?    | Answer 3   |
+| What did you do last week?   | I fix the problem with te likes idea  |
+| What are you going to do this week?   | I'm going to make the page of My account where the user can see their information   |
+| Are there any obstacles in the way?    | Nothing   |
 
 
 # Sprint retrospective 4️⃣
