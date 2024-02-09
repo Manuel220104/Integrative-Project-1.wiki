@@ -1,4 +1,4 @@
-# Welcome to the AcentosPage Wiki 👋📚
+# Welcome to the AcentosAoo Wiki 👋📚
 
 Welcome to the official **AcentosPage** Wiki, a comprehensive resource that provides detailed insights into our web application project. Here, you'll find an in-depth exploration of the project's purpose, scope, requirements, and functionalities.
 
